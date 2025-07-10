@@ -8,6 +8,9 @@
 <h2>📚 Wiki Pages</h2>
 <ul>
 <li>
+<p>[[Introduction]]</p>
+</li>
+<li>
 <p>[[Getting Started]]</p>
 </li>
 <li>
@@ -32,6 +35,107 @@
 <p>[[License &amp; Author]]</p>
 </li>
 </ul>
+<hr>
+<h1>📖 Introduction</h1>
+<p><strong>Actify – My Tasks</strong> is a modern web-based task management system designed to streamline your personal productivity. Built with a focus on simplicity, elegance, and functionality, it empowers users to stay organized, motivated, and on track.</p>
+<h3>🌍 Live Website</h3>
+<ul>
+<li>
+<p>Visit here: <a href="https://actify-omega.vercel.app/">https://actify-omega.vercel.app</a></p>
+</li>
+</ul>
+<h3>🎯 What Is Actify?</h3>
+<p>Actify is a personal and team productivity platform built for managing daily tasks, getting reminders, collaborating with teammates, and reflecting on accomplishments — all from one beautiful and intuitive dashboard.</p>
+<p>Whether you’re a student, professional, entrepreneur, or homemaker — Actify helps you plan your day, stay on top of your goals, and avoid overwhelm.</p>
+<h3>🧠 Core Concepts</h3>
+<ul>
+<li>
+<p><strong>Task Management</strong>: Add, complete, and organize your daily to-dos</p>
+</li>
+<li>
+<p><strong>Time Tracking</strong>: Track how long each task takes</p>
+</li>
+<li>
+<p><strong>Smart Notifications</strong>: Morning and night reminders via email</p>
+</li>
+<li>
+<p><strong>Calendar Integration</strong>: View tasks in calendar mode</p>
+</li>
+<li>
+<p><strong>Team Collaboration</strong>: Assign, delegate, and track progress across a group</p>
+</li>
+<li>
+<p><strong>Motivation Boost</strong>: Visual stats and motivational summaries</p>
+</li>
+</ul>
+<h3>🖥️ Interface Highlights</h3>
+<ul>
+<li>
+<p>Minimalistic design with luxury UI</p>
+</li>
+<li>
+<p>Fully responsive and mobile-friendly</p>
+</li>
+<li>
+<p>Color-coded task blocks for better visibility</p>
+</li>
+<li>
+<p>Sidebar navigation with profile, notifications, and analytics</p>
+</li>
+</ul>
+<h3>🔒 Account &amp; Login</h3>
+<ul>
+<li>
+<p>Secure authentication with email</p>
+</li>
+<li>
+<p>Personal profiles and avatars</p>
+</li>
+<li>
+<p>Track personal metrics like completed tasks, time logged, crown earned, etc.</p>
+</li>
+</ul>
+<h3>🤝 Social Features</h3>
+<ul>
+<li>
+<p>Add friends and follow their productivity</p>
+</li>
+<li>
+<p>View friend stats and shared accomplishments</p>
+</li>
+<li>
+<p>Block users and manage social interactions</p>
+</li>
+</ul>
+<h3>📊 Dashboards &amp; Reports</h3>
+<ul>
+<li>
+<p>See all tasks in a bird’s eye view</p>
+</li>
+<li>
+<p>Track what was completed and what’s pending</p>
+</li>
+<li>
+<p>Monitor performance over time</p>
+</li>
+</ul>
+<h3>🛠 Tech Stack</h3>
+<ul>
+<li>
+<p><strong>Frontend</strong>: React.js, Tailwind CSS, Vite</p>
+</li>
+<li>
+<p><strong>Backend</strong>: Node.js, Express.js</p>
+</li>
+<li>
+<p><strong>Database</strong>: MongoDB (Mongoose)</p>
+</li>
+<li>
+<p><strong>Deployment</strong>: Vercel (frontend), Render (backend)</p>
+</li>
+</ul>
+<h3>⚠️ Disclaimer</h3>
+<p>This project is a proprietary tool developed and maintained by <strong>Dharmik Gohil</strong>. Use of source code, reverse-engineering, or rebranding is strictly prohibited without prior authorization.</p>
 <hr>
 <h1>🚀 Getting Started with Actify</h1>
 <h2>1. Clone the Repository</h2>
@@ -58,7 +162,7 @@ npm run dev
 </code></pre>
 <p>Open your browser at: <code inline="">http://localhost:5173</code></p>
 <hr>
-<h1>📂 Project Structure</h1>
+<h1>🗂 Project Structure</h1>
 <pre><code>actify/
 ├── client/       # Frontend (Vite + React)
 ├── server/       # Backend (Express + MongoDB)
@@ -229,7 +333,7 @@ CNAME | actify | cname.vercel-dns.com
 </li>
 </ol>
 <hr>
-<h1>📚 License &amp; Author Info</h1>
+<h1>📄 License &amp; Author Info</h1>
 <h3>🚫 License</h3>
 <p>This project is <strong>NOT open-source</strong>.</p>
 <blockquote>
@@ -254,6 +358,7 @@ Welcome to the official Wiki for **Actify – My Tasks**, a clean and powerful p
 
 ## 📚 Wiki Pages
 
+* \[\[Introduction]]
 * \[\[Getting Started]]
 * \[\[Project Structure]]
 * \[\[Features]]
@@ -262,6 +367,67 @@ Welcome to the official Wiki for **Actify – My Tasks**, a clean and powerful p
 * \[\[API Overview]]
 * \[\[Screenshots & UI Flow]]
 * \[\[License & Author]]
+
+---
+
+# 📖 Introduction
+
+**Actify – My Tasks** is a modern web-based task management system designed to streamline your personal productivity. Built with a focus on simplicity, elegance, and functionality, it empowers users to stay organized, motivated, and on track.
+
+### 🌍 Live Website
+
+* Visit here: [https://actify-omega.vercel.app/](https://actify-omega.vercel.app)
+
+### 🎯 What Is Actify?
+
+Actify is a personal and team productivity platform built for managing daily tasks, getting reminders, collaborating with teammates, and reflecting on accomplishments — all from one beautiful and intuitive dashboard.
+
+Whether you’re a student, professional, entrepreneur, or homemaker — Actify helps you plan your day, stay on top of your goals, and avoid overwhelm.
+
+### 🧠 Core Concepts
+
+* **Task Management**: Add, complete, and organize your daily to-dos
+* **Time Tracking**: Track how long each task takes
+* **Smart Notifications**: Morning and night reminders via email
+* **Calendar Integration**: View tasks in calendar mode
+* **Team Collaboration**: Assign, delegate, and track progress across a group
+* **Motivation Boost**: Visual stats and motivational summaries
+
+### 🖥️ Interface Highlights
+
+* Minimalistic design with luxury UI
+* Fully responsive and mobile-friendly
+* Color-coded task blocks for better visibility
+* Sidebar navigation with profile, notifications, and analytics
+
+### 🔒 Account & Login
+
+* Secure authentication with email
+* Personal profiles and avatars
+* Track personal metrics like completed tasks, time logged, crown earned, etc.
+
+### 🤝 Social Features
+
+* Add friends and follow their productivity
+* View friend stats and shared accomplishments
+* Block users and manage social interactions
+
+### 📊 Dashboards & Reports
+
+* See all tasks in a bird’s eye view
+* Track what was completed and what’s pending
+* Monitor performance over time
+
+### 🛠 Tech Stack
+
+* **Frontend**: React.js, Tailwind CSS, Vite
+* **Backend**: Node.js, Express.js
+* **Database**: MongoDB (Mongoose)
+* **Deployment**: Vercel (frontend), Render (backend)
+
+### ⚠️ Disclaimer
+
+This project is a proprietary tool developed and maintained by **Dharmik Gohil**. Use of source code, reverse-engineering, or rebranding is strictly prohibited without prior authorization.
 
 ---
 
@@ -306,7 +472,7 @@ Open your browser at: `http://localhost:5173`
 
 ---
 
-# 📂 Project Structure
+# 🗂 Project Structure
 
 ```
 actify/
@@ -422,7 +588,7 @@ Be sure to **never push .env files to GitHub**.
 
 ---
 
-# 📚 License & Author Info
+# 📄 License & Author Info
 
 ### 🚫 License
 
@@ -435,7 +601,7 @@ This project is **NOT open-source**.
 
 **Dharmik Gohil**
 📧 Email: [[dharmikgohil395003@gmail.com](mailto:dharmikgohil395003@gmail.com)](mailto:dharmikgohil395003@gmail.com)
-📱 Mobile: +91 9624105887
+📱 Mobile: +91 962410587
 🌐 Website: [https://dharmikgohil.fun/](https://dharmikgohil.fun)
 
 **Actify is proudly presented and hosted by [[dharmikgohil.fun](https://dharmikgohil.fun/)](https://dharmikgohil.fun)**
